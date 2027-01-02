@@ -1,14 +1,14 @@
 {
   "schema": "gold-price-v1",
-  "generatedAt": "2027-01-01T00:10:22Z",
-  "asOf": "2027-01-01 08:56",
+  "generatedAt": "2027-01-02T01:44:58Z",
+  "asOf": "2027-01-02 09:36",
   "source": "한국금거래소 고시",
   "quote": {
-    "asOf": "2027-01-01 08:56",
+    "asOf": "2027-01-02 09:36",
     "source": "한국금거래소 고시",
     "buy24": 675000,
-    "buy24Diff": 1000,
-    "buy24Pct": 0.15,
+    "buy24Diff": 0,
+    "buy24Pct": 0.0,
     "sell24": 603000,
     "sell24Diff": 0,
     "sell24Pct": 0.0,
@@ -19,26 +19,31 @@
     "sell14": 343800,
     "sell14Pct": 0.0,
     "ptBuy": 270000,
-    "ptBuyPct": 1.12,
+    "ptBuyPct": 0.0,
     "ptSell": 219000,
-    "ptSellPct": 0.92,
-    "agBuy": 7570,
-    "agBuyPct": 0.93,
-    "agSell": 6470,
-    "agSellPct": 0.94,
+    "ptSellPct": 0.0,
+    "agBuy": 7560,
+    "agBuyPct": -0.13,
+    "agSell": 6460,
+    "agSellPct": -0.15,
     "krx1g": 153790,
     "krxPct": -1.02,
     "krx1don": 576713,
-    "intl1don": 573813,
+    "intl1don": 572299,
     "avgBuy": 671625,
     "avgSell": 603611,
     "avgAsOf": "15:35"
   },
   "chart": {
-    "source_dec": "goldpricekorea.com (한국금거래소 순금 24K 1돈 3.75g 일별 살 때/팔 때, 2027-01-01~01-01, 1영업일)",
+    "source_dec": "goldpricekorea.com (한국금거래소 순금 24K 1돈 3.75g 일별 살 때/팔 때, 2027-01-01~01-02, 2영업일)",
     "dec_daily": [
       {
         "d": "01.01",
+        "buy": 675000,
+        "sell": 603000
+      },
+      {
+        "d": "01.02",
         "buy": 675000,
         "sell": 603000
       }
@@ -122,7 +127,7 @@
   "meta": {
     "note": "Seeded from the verified data embedded in gold-apple-app/index.html (2026-12-31).",
     "updatedBy": "scripts/update_gold_price.py",
-    "checkedAt": "2027-01-01T00:10:22+00:00",
+    "checkedAt": "2027-01-02T01:44:58+00:00",
     "sources": {
       "quote": "https://goldpricekorea.com/ (한국금거래소 고시, Nuxt payload) — API 키 불필요",
       "chart_dec": "https://goldpricekorea.com/history/pure/{YYYY-MM} 일별 살 때/팔 때",
